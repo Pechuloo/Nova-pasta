@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="pagina-form">
+  <main>
+    <h1>Blog</h1>
+
+    <form action="/cadastrar_post" method="GET">
+      <button type="submit">Novo post</button>
+    </form>
+
+    <% if (erro != "") { %>
+      <p class="erro"><%= erro %></p>
+    <% } %>
+
+    <% if (posts.length == 0 && erro == "") { %>
+      <p>Nenhum post cadastrado ainda.</p>
+    <% } %>
+
+    <% for (var i = 0; i < posts.length; i++) { %>
+      <hr>
+      <h2><%= posts[i].titulo %></h2>
+      <p><b><%= posts[i].resumo %></b></p>
+      <p><%= posts[i].conteudo %></p>
+    <% } %>
+
+    <hr>
+    <a href="/">Voltar para projetos</a>
+  </main>
+</body>
+</html>

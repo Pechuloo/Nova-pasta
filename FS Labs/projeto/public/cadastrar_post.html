@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cadastrar post</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="pagina-form">
+  <main>
+    <h1>Novo post</h1>
+
+    <div class="cartao">
+      <form action="/cadastrar_post" method="POST">
+        <input type="text" name="titulo" placeholder="Título" required>
+        <input type="text" name="resumo" placeholder="Resumo" required>
+        <textarea name="conteudo" placeholder="Conteúdo" rows="6" cols="30" required></textarea>
+        <button type="submit">Cadastrar</button>
+      </form>
+      <p><a href="/blog">Voltar para o blog</a></p>
+    </div>
+  </main>
+</body>
+</html>
